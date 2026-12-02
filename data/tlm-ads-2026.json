@@ -1,9 +1,9 @@
 {
  "account": "The Little Market",
  "year": 2026,
- "cutoff": "2026-11-30",
- "generatedAt": "2026-12-01",
- "syncedAt": "2026-12-01T00:11:58Z",
+ "cutoff": "2026-12-01",
+ "generatedAt": "2026-12-02",
+ "syncedAt": "2026-12-02T09:13:51Z",
  "source": "Exportaciones de Meta Ads (Google Drive)",
  "platform": {
   "key": "meta",
@@ -10886,7 +10886,7 @@
   },
   {
    "name": "Noviembre",
-   "status": "parcial",
+   "status": "cerrado",
    "period": "1 - 30 Noviembre 2026",
    "sheet": {
     "title": "The Little Market - Noviembre 2026",
@@ -10895,36 +10895,36 @@
    "firstDay": "2026-11-02",
    "lastDay": "2026-11-30",
    "kpis": {
-    "spend": 1110.99,
-    "impressions": 125402,
-    "reach": 107978,
-    "clicks": 2061,
-    "landingViews": 801,
-    "addToCart": 1138,
+    "spend": 1119.65,
+    "impressions": 126277,
+    "reach": 108611,
+    "clicks": 2070,
+    "landingViews": 805,
+    "addToCart": 1153,
     "checkouts": 16,
     "purchases": 1,
     "revenue": 0.0,
     "conversations": 412,
     "interactions": 0,
     "profileVisits": 0,
-    "thruplays": 24296
+    "thruplays": 24408
    },
    "spendByGroup": {
-    "Ventas": 255.14,
-    "Mensajes": 686.81,
-    "Reconocimiento": 169.04
+    "Ventas": 259.69,
+    "Mensajes": 689.96,
+    "Reconocimiento": 170.0
    },
    "campaigns": [
     {
      "name": "E-Commerce | LR | Ventas",
      "objective": "Ventas",
      "group": "Ventas",
-     "spend": 255.14,
-     "impressions": 21959,
-     "reach": 13992,
-     "clicks": 618,
-     "landingViews": 558,
-     "addToCart": 701,
+     "spend": 259.69,
+     "impressions": 22363,
+     "reach": 14227,
+     "clicks": 623,
+     "landingViews": 562,
+     "addToCart": 710,
      "checkouts": 7,
      "purchases": 1,
      "revenue": 0.0,
@@ -10932,20 +10932,20 @@
      "interactions": 0,
      "profileVisits": 0,
      "thruplays": 0,
-     "cpm": 11.62,
-     "cpc": 0.4128,
+     "cpm": 11.61,
+     "cpc": 0.4168,
      "topAds": [
       {
        "name": "TLM Kids Carrusel",
-       "spend": 18.93,
-       "impressions": 1453,
-       "clicks": 14,
+       "spend": 20.69,
+       "impressions": 1560,
+       "clicks": 16,
        "purchases": 1,
        "revenue": 0.0,
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/28EE6pYQr9gNI7v"
+       "url": "https://fb.me/1YCb59ArxCUvRXA"
       },
       {
        "name": "Una nueva temporada llega llena de luz",
@@ -10957,7 +10957,7 @@
        "conversations": 7,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1XHf92BRrSrQUNv"
+       "url": "https://fb.me/28wQXS610VvbtzJ"
       },
       {
        "name": "40% Off",
@@ -10969,31 +10969,31 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/29uGg5juqiFO3sg"
+       "url": "https://fb.me/2cjQAOgFpPwp6ip"
       },
       {
        "name": "Royal Baby Foto",
-       "spend": 39.82,
-       "impressions": 3182,
-       "clicks": 58,
+       "spend": 42.08,
+       "impressions": 3425,
+       "clicks": 61,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 1,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1WxtCArU7Qg7DEF"
+       "url": "https://fb.me/29sv1AvpxbzoqdW"
       },
       {
        "name": "TLM Kids Video",
-       "spend": 4.73,
-       "impressions": 439,
+       "spend": 5.26,
+       "impressions": 493,
        "clicks": 15,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 1,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1X1QjsWkkBGPTtq"
+       "url": "https://fb.me/2gv3BRU7ciVkqP6"
       }
      ]
     },
@@ -11001,12 +11001,12 @@
      "name": "Mensajes WhatsApp & Tráfico al Perfil | LR",
      "objective": "Trafico",
      "group": "Mensajes",
-     "spend": 686.81,
-     "impressions": 45896,
-     "reach": 39837,
-     "clicks": 1176,
+     "spend": 689.96,
+     "impressions": 46128,
+     "reach": 40035,
+     "clicks": 1180,
      "landingViews": 36,
-     "addToCart": 176,
+     "addToCart": 182,
      "checkouts": 7,
      "purchases": 0,
      "revenue": 0.0,
@@ -11015,7 +11015,7 @@
      "profileVisits": 0,
      "thruplays": 0,
      "cpm": 14.96,
-     "cpc": 0.584,
+     "cpc": 0.5847,
      "topAds": [
       {
        "name": "Los vestidos más lindos",
@@ -11027,7 +11027,7 @@
        "conversations": 215,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2bkCplPCXWFwCgw"
+       "url": "https://fb.me/2bvGaDEtNsWCibD"
       },
       {
        "name": "Una nueva temporada",
@@ -11039,43 +11039,43 @@
        "conversations": 98,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2csiKVe6QayOSnM"
+       "url": "https://fb.me/23v13KAyU1z4Tfj"
       },
       {
        "name": "Nuevos detalles para ellas",
-       "spend": 129.84,
-       "impressions": 8967,
-       "clicks": 171,
+       "spend": 130.94,
+       "impressions": 9041,
+       "clicks": 174,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 69,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1TR8DXhNOORwUhi"
+       "url": "https://fb.me/1W8Gg0O7mQ0p8H6"
       },
       {
        "name": "¡Los nuevos favoritos de los más pequeños están aquí!",
-       "spend": 38.19,
-       "impressions": 2206,
+       "spend": 38.2,
+       "impressions": 2209,
        "clicks": 28,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 8,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1W0dJPkrk2cWyfz"
+       "url": "https://fb.me/2cKivEYwucS35VQ"
       },
       {
        "name": "Un recorrido por el lugar donde encontrarás todo para tu bebé",
-       "spend": 28.78,
-       "impressions": 1078,
+       "spend": 28.84,
+       "impressions": 1089,
        "clicks": 20,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 5,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2czYCh3dWM9DQdS"
+       "url": "https://fb.me/2cflE50tv4QXkp9"
       }
      ]
     },
@@ -11083,9 +11083,9 @@
      "name": "Campaña reconocimiento | LR Gasto total 2025",
      "objective": "Reconocimiento",
      "group": "Reconocimiento",
-     "spend": 169.04,
-     "impressions": 57547,
-     "reach": 54149,
+     "spend": 170.0,
+     "impressions": 57786,
+     "reach": 54349,
      "clicks": 267,
      "landingViews": 207,
      "addToCart": 261,
@@ -11095,21 +11095,21 @@
      "conversations": 4,
      "interactions": 0,
      "profileVisits": 0,
-     "thruplays": 24296,
+     "thruplays": 24408,
      "cpm": 2.94,
-     "cpc": 0.6331,
+     "cpc": 0.6367,
      "topAds": [
       {
        "name": "¿Vives fuera de Lima?",
-       "spend": 84.03,
-       "impressions": 30317,
+       "spend": 84.64,
+       "impressions": 30498,
        "clicks": 225,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 1,
        "profileVisits": 0,
-       "thruplays": 13274,
-       "url": "https://fb.me/29sTRZgiACTpZgE"
+       "thruplays": 13350,
+       "url": "https://fb.me/23PYJI3lKmrekb7"
       },
       {
        "name": "Una nueva temporada llega llena de luz",
@@ -11121,7 +11121,7 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 4797,
-       "url": "https://fb.me/2mjINoEs1yi2Wiw"
+       "url": "https://fb.me/1UpGOiUUW9rnZwI"
       },
       {
        "name": "¿Ya visitaste nuestra tienda? 🩵",
@@ -11133,19 +11133,19 @@
        "conversations": 3,
        "profileVisits": 0,
        "thruplays": 3573,
-       "url": "https://fb.me/23GjFpdHtVhnlTA"
+       "url": "https://fb.me/2QBG3I9Lt7ICbY6"
       },
       {
        "name": "Un recorrido por el lugar donde encontrarás todo para tu bebé - Copia",
-       "spend": 18.39,
-       "impressions": 4310,
+       "spend": 18.4,
+       "impressions": 4312,
        "clicks": 9,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 0,
        "profileVisits": 0,
-       "thruplays": 2448,
-       "url": "https://fb.me/2aUCQJd3RXYka5E"
+       "thruplays": 2449,
+       "url": "https://fb.me/290CixZm8KnUyIQ"
       },
       {
        "name": "Un recorrido por el lugar donde encontrarás todo para tu bebé",
@@ -11157,7 +11157,7 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 192,
-       "url": "https://fb.me/1WLlGedVdUJy1KG"
+       "url": "https://fb.me/1XCPb7Pj22LALep"
       }
      ]
     }
@@ -11171,42 +11171,42 @@
    "unique": {
     "campaigns": {
      "Mensajes WhatsApp & Tráfico al Perfil | LR": {
-      "reach": 20577,
-      "impressions": 45896
+      "reach": 20704,
+      "impressions": 46128
      },
      "E-Commerce | LR | Ventas": {
-      "reach": 6192,
-      "impressions": 21959
+      "reach": 6319,
+      "impressions": 22363
      },
      "Campaña reconocimiento | LR Gasto total 2025": {
-      "reach": 36115,
-      "impressions": 57547
+      "reach": 36195,
+      "impressions": 57786
      }
     },
     "sets": {
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento": {
-      "reach": 20274,
-      "impressions": 33322
+      "reach": 20308,
+      "impressions": 33380
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento - exclusión": {
-      "reach": 19342,
-      "impressions": 24225
+      "reach": 19427,
+      "impressions": 24406
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños": {
-      "reach": 3372,
-      "impressions": 9302
+      "reach": 3520,
+      "impressions": 9706
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños -  Remarketing": {
       "reach": 4002,
       "impressions": 12657
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda": {
-      "reach": 6448,
-      "impressions": 12748
+      "reach": 6482,
+      "impressions": 12824
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2": {
-      "reach": 15770,
-      "impressions": 33148
+      "reach": 15872,
+      "impressions": 33304
      }
     },
     "ads": {
@@ -11214,37 +11214,45 @@
       "reach": 9221,
       "impressions": 11870
      },
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda|Rosalie nos cuenta su experiencia haciendo su lista - Copia": {
+      "reach": 34,
+      "impressions": 36
+     },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda|Un espacio no es solo decoración": {
       "reach": 210,
       "impressions": 255
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|Nuevos detalles para ellas": {
-      "reach": 5922,
-      "impressions": 8967
+      "reach": 5958,
+      "impressions": 9041
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda|Un recorrido por el lugar donde encontrarás todo para tu bebé": {
-      "reach": 757,
-      "impressions": 1078
+      "reach": 764,
+      "impressions": 1089
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda|Haz que tu Baby Shower sea aún más especial": {
       "reach": 316,
       "impressions": 450
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|Haz que tu Baby Shower sea aún más especial": {
-      "reach": 96,
-      "impressions": 118
+      "reach": 98,
+      "impressions": 120
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento - exclusión|Un recorrido por el lugar donde encontrarás todo para tu bebé": {
       "reach": 408,
       "impressions": 456
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento - exclusión|¿Vives fuera de Lima?": {
-      "reach": 19012,
-      "impressions": 23747
+      "reach": 19095,
+      "impressions": 23928
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|Un recorrido por el lugar donde encontrarás todo para tu bebé - Copia": {
       "reach": 3477,
-      "impressions": 4310
+      "impressions": 4312
+     },
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|Haz que tu Baby Shower sea aún más especial - Copia": {
+      "reach": 26,
+      "impressions": 42
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|¿Vives fuera de Lima?": {
       "reach": 5353,
@@ -11283,8 +11291,8 @@
       "impressions": 95
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids Carrusel": {
-      "reach": 286,
-      "impressions": 472
+      "reach": 341,
+      "impressions": 579
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda|¡Los nuevos favoritos de los más pequeños están aquí!": {
       "reach": 375,
@@ -11295,8 +11303,8 @@
       "impressions": 21867
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|¡Los nuevos favoritos de los más pequeños están aquí!": {
-      "reach": 1078,
-      "impressions": 1743
+      "reach": 1081,
+      "impressions": 1746
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños -  Remarketing|TLM Kids Foto": {
       "reach": 309,
@@ -11323,16 +11331,16 @@
       "impressions": 22
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids Video": {
-      "reach": 132,
-      "impressions": 217
+      "reach": 163,
+      "impressions": 271
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños -  Remarketing|TLM Kids Video": {
       "reach": 164,
       "impressions": 222
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|Royal Baby Foto": {
-      "reach": 695,
-      "impressions": 1150
+      "reach": 828,
+      "impressions": 1393
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|Una nueva temporada llega llena de luz": {
       "reach": 2564,
@@ -11355,16 +11363,16 @@
       "impressions": 59
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|Black Week - video": {
-      "reach": 73,
-      "impressions": 94
+      "reach": 82,
+      "impressions": 108
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|🖤 ¡BLACK WEEK con hasta 50% OFF! ✨": {
-      "reach": 319,
-      "impressions": 453
+      "reach": 369,
+      "impressions": 530
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda|🖤 ¡BLACK WEEK con hasta 50% OFF! ✨": {
-      "reach": 55,
-      "impressions": 60
+      "reach": 82,
+      "impressions": 89
      }
     }
    },
@@ -11377,7 +11385,7 @@
      "Conversaciones con mensajes iniciadas",
      215,
      26,
-     "https://fb.me/2bkCplPCXWFwCgw",
+     "https://fb.me/2bvGaDEtNsWCibD",
      265.75,
      21867,
      18904,
@@ -11399,7 +11407,7 @@
      "Conversaciones con mensajes iniciadas",
      98,
      26,
-     "https://fb.me/2csiKVe6QayOSnM",
+     "https://fb.me/23v13KAyU1z4Tfj",
      191.27,
      10442,
      9367,
@@ -11420,12 +11428,12 @@
      "Mensajes",
      "Conversaciones con mensajes iniciadas",
      69,
-     20,
-     "https://fb.me/1TR8DXhNOORwUhi",
-     129.84,
-     8967,
-     7835,
-     171,
+     21,
+     "https://fb.me/1W8Gg0O7mQ0p8H6",
+     130.94,
+     9041,
+     7905,
+     174,
      1,
      0,
      0,
@@ -11443,7 +11451,7 @@
      "Compras en el sitio web",
      0,
      9,
-     "https://fb.me/248LBoiF7tRQUNp",
+     "https://fb.me/2asUbLAtM13hccw",
      87.86,
      7514,
      4527,
@@ -11465,7 +11473,7 @@
      "Compras en el sitio web",
      0,
      21,
-     "https://fb.me/1XHf92BRrSrQUNv",
+     "https://fb.me/28wQXS610VvbtzJ",
      66.95,
      6600,
      4109,
@@ -11485,12 +11493,12 @@
      "Conjunto Reconocimiento - exclusión",
      "Reconocimiento",
      "ThruPlay",
-     10223,
+     10299,
      27,
-     "https://fb.me/29sTRZgiACTpZgE",
-     63.35,
-     23747,
-     22470,
+     "https://fb.me/23PYJI3lKmrekb7",
+     63.96,
+     23928,
+     22633,
      178,
      164,
      206,
@@ -11499,7 +11507,7 @@
      0.0,
      0,
      0,
-     10223
+     10299
     ],
     [
      "Una nueva temporada llega llena de luz",
@@ -11509,7 +11517,7 @@
      "ThruPlay",
      4792,
      18,
-     "https://fb.me/2mjINoEs1yi2Wiw",
+     "https://fb.me/1UpGOiUUW9rnZwI",
      37.69,
      10478,
      9511,
@@ -11530,11 +11538,11 @@
      "Mensajes",
      "Conversaciones con mensajes iniciadas",
      6,
-     14,
-     "https://fb.me/2ate6AG9HXgN1vE",
-     29.87,
-     1743,
-     1334,
+     15,
+     "https://fb.me/1VYOVzXlkALg86v",
+     29.88,
+     1746,
+     1337,
      23,
      1,
      10,
@@ -11552,11 +11560,11 @@
      "Mensajes",
      "Conversaciones con mensajes iniciadas",
      5,
-     28,
-     "https://fb.me/2czYCh3dWM9DQdS",
-     28.78,
-     1078,
-     908,
+     29,
+     "https://fb.me/2cflE50tv4QXkp9",
+     28.84,
+     1089,
+     919,
      20,
      0,
      0,
@@ -11575,7 +11583,7 @@
      "ThruPlay",
      3573,
      22,
-     "https://fb.me/23GjFpdHtVhnlTA",
+     "https://fb.me/2QBG3I9Lt7ICbY6",
      27.55,
      11870,
      11463,
@@ -11597,7 +11605,7 @@
      "Compras en el sitio web",
      0,
      16,
-     "https://fb.me/2d4zQmEgGmT5dCN",
+     "https://fb.me/1VXVC6nV685ZX7W",
      24.42,
      2032,
      1358,
@@ -11619,7 +11627,7 @@
      "ThruPlay",
      3051,
      16,
-     "https://fb.me/2cAo2PWcAlU9Jxb",
+     "https://fb.me/2cMAK5v8dKNzl14",
      20.68,
      6570,
      6058,
@@ -11639,12 +11647,12 @@
      "Conjunto Reconocimiento",
      "Reconocimiento",
      "ThruPlay",
-     2448,
-     14,
-     "https://fb.me/2aUCQJd3RXYka5E",
-     18.39,
-     4310,
-     4125,
+     2449,
+     15,
+     "https://fb.me/290CixZm8KnUyIQ",
+     18.4,
+     4312,
+     4127,
      9,
      0,
      0,
@@ -11653,7 +11661,29 @@
      0.0,
      0,
      0,
-     2448
+     2449
+    ],
+    [
+     "Royal Baby Foto",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     21,
+     "https://fb.me/29sv1AvpxbzoqdW",
+     17.66,
+     1393,
+     991,
+     30,
+     28,
+     39,
+     0,
+     0,
+     0.0,
+     1,
+     0,
+     0
     ],
     [
      "40% Off",
@@ -11663,7 +11693,7 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/27oJqv4959h8U4i",
+     "https://fb.me/2CSmjl40oJ4tBXA",
      16.2,
      1220,
      666,
@@ -11678,20 +11708,20 @@
      0
     ],
     [
-     "Royal Baby Foto",
-     "E-Commerce | LR | Ventas",
-     "Conjunto de ventas - Ropa para niños",
-     "Ventas",
-     "Compras en el sitio web",
-     0,
-     21,
-     "https://fb.me/1WxtCArU7Qg7DEF",
-     15.4,
-     1150,
-     850,
-     27,
-     26,
-     33,
+     "Haz que tu Baby Shower sea aún más especial",
+     "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "Mensajes Ig - Tienda",
+     "Mensajes",
+     "Conversaciones con mensajes iniciadas",
+     1,
+     9,
+     "https://fb.me/1Xm1xq7u823VgLw",
+     13.18,
+     450,
+     357,
+     10,
+     1,
+     2,
      0,
      0,
      0.0,
@@ -11700,20 +11730,20 @@
      0
     ],
     [
-     "Haz que tu Baby Shower sea aún más especial",
+     "🖤 ¡BLACK WEEK con hasta 50% OFF! ✨",
      "Mensajes WhatsApp & Tráfico al Perfil | LR",
-     "Mensajes Ig - Tienda",
+     "Mensajes WhatsApp  2",
      "Mensajes",
      "Conversaciones con mensajes iniciadas",
      1,
-     9,
-     "https://fb.me/29lHZPmzyPGYTL3",
-     13.18,
-     450,
-     357,
-     10,
      1,
-     2,
+     "https://fb.me/28YtxTBm8y8mA3j",
+     11.31,
+     530,
+     370,
+     4,
+     0,
+     6,
      0,
      0,
      0.0,
@@ -11729,7 +11759,7 @@
      "Compras en el sitio web",
      0,
      16,
-     "https://fb.me/2cex0Qr95MITkVN",
+     "https://fb.me/243bqJVyA59T3ts",
      10.66,
      981,
      670,
@@ -11744,24 +11774,24 @@
      0
     ],
     [
-     "🖤 ¡BLACK WEEK con hasta 50% OFF! ✨",
-     "Mensajes WhatsApp & Tráfico al Perfil | LR",
-     "Mensajes WhatsApp  2",
-     "Mensajes",
-     "Conversaciones con mensajes iniciadas",
+     "TLM Kids Carrusel",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     1,
+     13,
+     "https://fb.me/1YCb59ArxCUvRXA",
+     10.03,
+     579,
+     413,
+     7,
+     6,
+     8,
      1,
      1,
-     "https://fb.me/24fl7Df9nn6RRn7",
-     10.11,
-     453,
-     319,
-     4,
-     0,
-     1,
-     0,
-     0,
      0.0,
-     1,
+     0,
      0,
      0
     ],
@@ -11773,7 +11803,7 @@
      "Conversaciones con mensajes iniciadas",
      2,
      9,
-     "https://fb.me/1W0dJPkrk2cWyfz",
+     "https://fb.me/2cKivEYwucS35VQ",
      8.32,
      463,
      425,
@@ -11788,28 +11818,6 @@
      0
     ],
     [
-     "TLM Kids Carrusel",
-     "E-Commerce | LR | Ventas",
-     "Conjunto de ventas - Ropa para niños",
-     "Ventas",
-     "Compras en el sitio web",
-     1,
-     13,
-     "https://fb.me/28EE6pYQr9gNI7v",
-     8.27,
-     472,
-     350,
-     5,
-     4,
-     5,
-     1,
-     1,
-     0.0,
-     0,
-     0,
-     0
-    ],
-    [
      "40% Off",
      "E-Commerce | LR | Ventas",
      "Conjunto de ventas - Ropa para niños",
@@ -11817,7 +11825,7 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/29uGg5juqiFO3sg",
+     "https://fb.me/2cjQAOgFpPwp6ip",
      7.29,
      440,
      281,
@@ -11839,7 +11847,7 @@
      "Conversaciones con mensajes iniciadas",
      2,
      3,
-     "https://fb.me/qArOeRoSl4bh7pG",
+     "https://fb.me/2ygQ5KtOoY5NttL",
      6.07,
      255,
      231,
@@ -11861,35 +11869,13 @@
      "Compras en el sitio web",
      0,
      15,
-     "https://fb.me/2ulEWvckkelCDM8",
+     "https://fb.me/1WKVF3OOzvPRd6L",
      3.86,
      482,
      367,
      4,
      3,
      4,
-     0,
-     0,
-     0.0,
-     0,
-     0,
-     0
-    ],
-    [
-     "Black Week - video",
-     "E-Commerce | LR | Ventas",
-     "Conjunto de ventas - Ropa para niños",
-     "Ventas",
-     "Compras en el sitio web",
-     0,
-     1,
-     "https://fb.me/2cFRsQfifPVSQXn",
-     3.03,
-     130,
-     98,
-     1,
-     1,
-     3,
      0,
      0,
      0.0,
@@ -11905,13 +11891,35 @@
      "Compras en el sitio web",
      0,
      13,
-     "https://fb.me/1X1QjsWkkBGPTtq",
-     2.82,
-     217,
-     148,
+     "https://fb.me/2gv3BRU7ciVkqP6",
+     3.35,
+     271,
+     179,
      3,
      1,
      2,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Black Week - video",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     1,
+     "https://fb.me/2n5NXIFI6sastEw",
+     3.03,
+     130,
+     98,
+     1,
+     1,
+     3,
      0,
      0,
      0.0,
@@ -11926,11 +11934,11 @@
      "Mensajes",
      "Conversaciones con mensajes iniciadas",
      0,
-     12,
-     "https://fb.me/2lIBXthZEWZJTzn",
-     2.13,
-     118,
-     102,
+     13,
+     "https://fb.me/265OHPwlvfDaO5h",
+     2.14,
+     120,
+     104,
      3,
      1,
      1,
@@ -11949,7 +11957,7 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/265rf82xtjva5qL",
+     "https://fb.me/2mbrYbnInL9UxG2",
      1.94,
      95,
      74,
@@ -11971,7 +11979,7 @@
      "Compras en el sitio web",
      0,
      12,
-     "https://fb.me/1W3xAZOhKtgpEyA",
+     "https://fb.me/1Xt3nXJj1c7Ab6F",
      1.91,
      222,
      185,
@@ -11993,13 +12001,13 @@
      "Conversaciones con mensajes iniciadas",
      0,
      1,
-     "https://fb.me/ze5779UZJaHQq3D",
-     1.49,
-     60,
-     55,
+     "https://fb.me/qy7PvsHfcX0yQVW",
+     1.76,
+     89,
+     82,
      0,
      0,
-     0,
+     1,
      0,
      0,
      0.0,
@@ -12015,7 +12023,7 @@
      "Compras en el sitio web",
      0,
      2,
-     "https://fb.me/2o61op11pJKW7tp",
+     "https://fb.me/qyDTILSFcFdGd8D",
      1.37,
      104,
      69,
@@ -12037,7 +12045,7 @@
      "ThruPlay",
      192,
      13,
-     "https://fb.me/1WLlGedVdUJy1KG",
+     "https://fb.me/1XCPb7Pj22LALep",
      1.31,
      456,
      426,
@@ -12059,7 +12067,7 @@
      "Compras en el sitio web",
      0,
      1,
-     "https://fb.me/qxEYjuifG2MRb3V",
+     "https://fb.me/2d3tiHrqEE8v8Ps",
      0.88,
      80,
      60,
@@ -12081,7 +12089,7 @@
      "Compras en el sitio web",
      0,
      9,
-     "https://fb.me/2F0k5KqkAnnxf9F",
+     "https://fb.me/20nAu4alpcQamJf",
      0.87,
      110,
      92,
@@ -12103,11 +12111,33 @@
      "Compras en el sitio web",
      0,
      1,
-     "https://fb.me/2ezaBehpTSpiB7d",
+     "https://fb.me/30ufeBEDcUUsVfM",
      0.68,
      59,
      43,
      0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Rosalie nos cuenta su experiencia haciendo su lista - Copia",
+     "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "Mensajes Ig - Tienda",
+     "Mensajes",
+     "Conversaciones con mensajes iniciadas",
+     0,
+     1,
+     "https://fb.me/2e9y1hPoYrdoO0q",
+     0.5,
+     36,
+     34,
+     1,
      0,
      0,
      0,
@@ -12125,7 +12155,7 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/2lliGCsvj66yeVA",
+     "https://fb.me/1YE8TrbMfwGyqGO",
      0.43,
      33,
      29,
@@ -12140,6 +12170,28 @@
      0
     ],
     [
+     "Haz que tu Baby Shower sea aún más especial - Copia",
+     "Campaña reconocimiento | LR Gasto total 2025",
+     "Conjunto Reconocimiento",
+     "Reconocimiento",
+     "ThruPlay",
+     34,
+     1,
+     "https://fb.me/1XoK0OFX7lzCXFb",
+     0.31,
+     42,
+     26,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     34
+    ],
+    [
      "Primavera  - Colección",
      "E-Commerce | LR | Ventas",
      "Conjunto de ventas - Ropa para niños -  Remarketing",
@@ -12147,7 +12199,7 @@
      "Compras en el sitio web",
      0,
      1,
-     "https://fb.me/28bR5YFyec7bic1",
+     "https://fb.me/2jGOwkKVNlRaKCF",
      0.22,
      7,
      6,
@@ -12162,6 +12214,28 @@
      0
     ],
     [
+     "Black Week - video",
+     "Campaña reconocimiento | LR Gasto total 2025",
+     "Conjunto Reconocimiento",
+     "Reconocimiento",
+     "ThruPlay",
+     13,
+     1,
+     "https://fb.me/2ctlmzMmfsclBd1",
+     0.1,
+     108,
+     83,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     13
+    ],
+    [
      "Primavera",
      "E-Commerce | LR | Ventas",
      "Conjunto de ventas - Ropa para niños",
@@ -12169,7 +12243,7 @@
      "Compras en el sitio web",
      0,
      2,
-     "https://fb.me/2kIsgHUC0NFCrCm",
+     "https://fb.me/qxu5gvXcU24sj05",
      0.08,
      11,
      10,
@@ -12184,28 +12258,6 @@
      0
     ],
     [
-     "Black Week - video",
-     "Campaña reconocimiento | LR Gasto total 2025",
-     "Conjunto Reconocimiento",
-     "Reconocimiento",
-     "ThruPlay",
-     12,
-     1,
-     "https://fb.me/2f29IHEahGYXIL5",
-     0.07,
-     94,
-     74,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0.0,
-     0,
-     0,
-     12
-    ],
-    [
      "Una nueva temporada llega llena de luz",
      "Campaña reconocimiento | LR Gasto total 2025",
      "Conjunto Reconocimiento - exclusión",
@@ -12213,7 +12265,7 @@
      "ThruPlay",
      5,
      0,
-     "https://fb.me/2khJ99pzRweGPkW",
+     "https://fb.me/2daYaU1DdD6EkHT",
      0.0,
      22,
      22,
@@ -12231,14 +12283,332 @@
   },
   {
    "name": "Diciembre",
-   "status": "sin-datos",
-   "period": null,
-   "sheet": null,
-   "firstDay": null,
-   "lastDay": null,
-   "kpis": null,
-   "spendByGroup": {},
-   "campaigns": []
+   "status": "parcial",
+   "period": "1 - 1 Diciembre 2026",
+   "sheet": {
+    "title": "The Little Market - Diciembre 2026",
+    "id": "1genFVGbJWnWXPgAJ_-i4loIRb8bMIrtEYQFNivfBVWM"
+   },
+   "firstDay": "2026-12-01",
+   "lastDay": "2026-12-01",
+   "kpis": {
+    "spend": 10.11,
+    "impressions": 1001,
+    "reach": 864,
+    "clicks": 8,
+    "landingViews": 3,
+    "addToCart": 5,
+    "checkouts": 0,
+    "purchases": 0,
+    "revenue": 0.0,
+    "conversations": 0,
+    "interactions": 0,
+    "profileVisits": 0,
+    "thruplays": 188
+   },
+   "spendByGroup": {
+    "Ventas": 3.85,
+    "Mensajes": 5.0,
+    "Reconocimiento": 1.26
+   },
+   "campaigns": [
+    {
+     "name": "E-Commerce | LR | Ventas",
+     "objective": "Ventas",
+     "group": "Ventas",
+     "spend": 3.85,
+     "impressions": 362,
+     "reach": 267,
+     "clicks": 3,
+     "landingViews": 1,
+     "addToCart": 3,
+     "checkouts": 0,
+     "purchases": 0,
+     "revenue": 0.0,
+     "conversations": 0,
+     "interactions": 0,
+     "profileVisits": 0,
+     "thruplays": 0,
+     "cpm": 10.64,
+     "cpc": 1.2833,
+     "topAds": [
+      {
+       "name": "Royal Baby Foto",
+       "spend": 1.77,
+       "impressions": 207,
+       "clicks": 3,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/29sv1AvpxbzoqdW"
+      },
+      {
+       "name": "TLM Kids Carrusel",
+       "spend": 2.03,
+       "impressions": 142,
+       "clicks": 0,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/1YCb59ArxCUvRXA"
+      },
+      {
+       "name": "TLM Kids Video",
+       "spend": 0.05,
+       "impressions": 13,
+       "clicks": 0,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/2gv3BRU7ciVkqP6"
+      }
+     ]
+    },
+    {
+     "name": "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "objective": "Trafico",
+     "group": "Mensajes",
+     "spend": 5.0,
+     "impressions": 286,
+     "reach": 260,
+     "clicks": 2,
+     "landingViews": 0,
+     "addToCart": 0,
+     "checkouts": 0,
+     "purchases": 0,
+     "revenue": 0.0,
+     "conversations": 0,
+     "interactions": 0,
+     "profileVisits": 0,
+     "thruplays": 0,
+     "cpm": 17.48,
+     "cpc": 2.5,
+     "topAds": [
+      {
+       "name": "Nuevos detalles para ellas",
+       "spend": 5.0,
+       "impressions": 286,
+       "clicks": 2,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/1W8Gg0O7mQ0p8H6"
+      }
+     ]
+    },
+    {
+     "name": "Campaña reconocimiento | LR Gasto total 2025",
+     "objective": "Reconocimiento",
+     "group": "Reconocimiento",
+     "spend": 1.26,
+     "impressions": 353,
+     "reach": 337,
+     "clicks": 3,
+     "landingViews": 2,
+     "addToCart": 2,
+     "checkouts": 0,
+     "purchases": 0,
+     "revenue": 0.0,
+     "conversations": 0,
+     "interactions": 0,
+     "profileVisits": 0,
+     "thruplays": 188,
+     "cpm": 3.57,
+     "cpc": 0.42,
+     "topAds": [
+      {
+       "name": "¿Vives fuera de Lima?",
+       "spend": 1.26,
+       "impressions": 353,
+       "clicks": 3,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 188,
+       "url": "https://fb.me/2cMAK5v8dKNzl14"
+      }
+     ]
+    }
+   ],
+   "nexus": {
+    "from": "2026-12-01",
+    "to": "2026-12-01",
+    "days": 1,
+    "missing": []
+   },
+   "unique": {
+    "campaigns": {
+     "Mensajes WhatsApp & Tráfico al Perfil | LR": {
+      "reach": 260,
+      "impressions": 286
+     },
+     "E-Commerce | LR | Ventas": {
+      "reach": 245,
+      "impressions": 362
+     },
+     "Campaña reconocimiento | LR Gasto total 2025": {
+      "reach": 331,
+      "impressions": 353
+     }
+    },
+    "sets": {
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento": {
+      "reach": 337,
+      "impressions": 353
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños": {
+      "reach": 245,
+      "impressions": 362
+     },
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2": {
+      "reach": 260,
+      "impressions": 286
+     }
+    },
+    "ads": {
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|Nuevos detalles para ellas": {
+      "reach": 260,
+      "impressions": 286
+     },
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|¿Vives fuera de Lima?": {
+      "reach": 337,
+      "impressions": 353
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids Carrusel": {
+      "reach": 98,
+      "impressions": 142
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids Video": {
+      "reach": 8,
+      "impressions": 13
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|Royal Baby Foto": {
+      "reach": 166,
+      "impressions": 207
+     }
+    }
+   },
+   "ads": [
+    [
+     "Nuevos detalles para ellas",
+     "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "Mensajes WhatsApp  2",
+     "Mensajes",
+     "Conversaciones con mensajes iniciadas",
+     0,
+     1,
+     "https://fb.me/1W8Gg0O7mQ0p8H6",
+     5.0,
+     286,
+     260,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "TLM Kids Carrusel",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     1,
+     "https://fb.me/1YCb59ArxCUvRXA",
+     2.03,
+     142,
+     98,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Royal Baby Foto",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     1,
+     "https://fb.me/29sv1AvpxbzoqdW",
+     1.77,
+     207,
+     161,
+     3,
+     1,
+     2,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "¿Vives fuera de Lima?",
+     "Campaña reconocimiento | LR Gasto total 2025",
+     "Conjunto Reconocimiento",
+     "Reconocimiento",
+     "ThruPlay",
+     188,
+     1,
+     "https://fb.me/2cMAK5v8dKNzl14",
+     1.26,
+     353,
+     337,
+     3,
+     2,
+     2,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     188
+    ],
+    [
+     "TLM Kids Video",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     1,
+     "https://fb.me/2gv3BRU7ciVkqP6",
+     0.05,
+     13,
+     8,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  ]
 }
