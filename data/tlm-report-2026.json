@@ -1,9 +1,9 @@
 {
  "account": "The Little Market",
  "year": 2026,
- "cutoff": "2026-11-30",
+ "cutoff": "2026-12-06",
  "generatedAt": "2026-12-07",
- "syncedAt": "2026-12-07T04:23:18Z",
+ "syncedAt": "2026-12-07T08:48:57Z",
  "source": "Exportaciones de Meta Ads (Google Drive)",
  "platform": {
   "key": "meta",
@@ -12283,17 +12283,484 @@
   },
   {
    "name": "Diciembre",
-   "status": "sin-datos",
-   "period": null,
+   "status": "parcial",
+   "period": "1 - 6 Diciembre 2026",
    "sheet": {
     "title": "The Little Market - Diciembre 2026",
     "id": "1genFVGbJWnWXPgAJ_-i4loIRb8bMIrtEYQFNivfBVWM"
    },
-   "firstDay": null,
-   "lastDay": null,
-   "kpis": null,
-   "spendByGroup": {},
-   "campaigns": []
+   "firstDay": "2026-12-01",
+   "lastDay": "2026-12-06",
+   "kpis": {
+    "spend": 116.35,
+    "impressions": 13982,
+    "reach": 11078,
+    "clicks": 133,
+    "landingViews": 65,
+    "addToCart": 30,
+    "checkouts": 0,
+    "purchases": 1,
+    "revenue": 0.0,
+    "conversations": 18,
+    "interactions": 0,
+    "profileVisits": 0,
+    "thruplays": 2825
+   },
+   "spendByGroup": {
+    "Ventas": 57.27,
+    "Mensajes": 38.38,
+    "Reconocimiento": 20.7
+   },
+   "campaigns": [
+    {
+     "name": "E-Commerce | LR | Ventas",
+     "objective": "Ventas",
+     "group": "Ventas",
+     "spend": 57.27,
+     "impressions": 5787,
+     "reach": 3783,
+     "clicks": 65,
+     "landingViews": 51,
+     "addToCart": 24,
+     "checkouts": 0,
+     "purchases": 1,
+     "revenue": 0.0,
+     "conversations": 2,
+     "interactions": 0,
+     "profileVisits": 0,
+     "thruplays": 0,
+     "cpm": 9.9,
+     "cpc": 0.8811,
+     "topAds": [
+      {
+       "name": "Royal Baby Foto",
+       "spend": 32.52,
+       "impressions": 3784,
+       "clicks": 51,
+       "purchases": 1,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/2jPv0jKMayPsstn"
+      },
+      {
+       "name": "TLM Kids Carrusel",
+       "spend": 20.45,
+       "impressions": 1542,
+       "clicks": 11,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 1,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/1WDcpakuH6n77jd"
+      },
+      {
+       "name": "TLM Kids Video",
+       "spend": 4.3,
+       "impressions": 461,
+       "clicks": 3,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 1,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/24wUUuVJ5e3MfGz"
+      }
+     ]
+    },
+    {
+     "name": "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "objective": "Trafico",
+     "group": "Mensajes",
+     "spend": 38.38,
+     "impressions": 2409,
+     "reach": 2048,
+     "clicks": 41,
+     "landingViews": 3,
+     "addToCart": 0,
+     "checkouts": 0,
+     "purchases": 0,
+     "revenue": 0.0,
+     "conversations": 16,
+     "interactions": 0,
+     "profileVisits": 0,
+     "thruplays": 0,
+     "cpm": 15.93,
+     "cpc": 0.9361,
+     "topAds": [
+      {
+       "name": "Nuevos detalles para ellas",
+       "spend": 37.82,
+       "impressions": 2361,
+       "clicks": 41,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 16,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/1XD1kGupOC5V7PD"
+      },
+      {
+       "name": "Haz que tu Baby Shower sea aún más especial",
+       "spend": 0.35,
+       "impressions": 25,
+       "clicks": 0,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/2ckfcG0YJ4HGSHL"
+      },
+      {
+       "name": "¡Los nuevos favoritos de los más pequeños están aquí!",
+       "spend": 0.21,
+       "impressions": 23,
+       "clicks": 0,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 0,
+       "url": "https://fb.me/2ouNpib8JhNBDOA"
+      }
+     ]
+    },
+    {
+     "name": "Campaña reconocimiento | LR Gasto total 2025",
+     "objective": "Reconocimiento",
+     "group": "Reconocimiento",
+     "spend": 20.7,
+     "impressions": 5786,
+     "reach": 5247,
+     "clicks": 27,
+     "landingViews": 11,
+     "addToCart": 6,
+     "checkouts": 0,
+     "purchases": 0,
+     "revenue": 0.0,
+     "conversations": 0,
+     "interactions": 0,
+     "profileVisits": 0,
+     "thruplays": 2825,
+     "cpm": 3.58,
+     "cpc": 0.7667,
+     "topAds": [
+      {
+       "name": "¿Vives fuera de Lima?",
+       "spend": 7.78,
+       "impressions": 2519,
+       "clicks": 22,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 1155,
+       "url": "https://fb.me/2c9pk0h4mLwA0AG"
+      },
+      {
+       "name": "Haz que tu Baby Shower sea aún más especial - Copia",
+       "spend": 6.64,
+       "impressions": 1469,
+       "clicks": 1,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 836,
+       "url": "https://fb.me/29LUX4QkzIXK2qN"
+      },
+      {
+       "name": "Un recorrido por el lugar donde encontrarás todo para tu bebé - Copia",
+       "spend": 6.28,
+       "impressions": 1798,
+       "clicks": 4,
+       "purchases": 0,
+       "revenue": 0.0,
+       "conversations": 0,
+       "profileVisits": 0,
+       "thruplays": 834,
+       "url": "https://fb.me/2kFORsHyYBnkj0x"
+      }
+     ]
+    }
+   ],
+   "nexus": {
+    "from": "2026-12-01",
+    "to": "2026-12-06",
+    "days": 6,
+    "missing": []
+   },
+   "unique": {
+    "campaigns": {
+     "Mensajes WhatsApp & Tráfico al Perfil | LR": {
+      "reach": 1626,
+      "impressions": 2409
+     },
+     "E-Commerce | LR | Ventas": {
+      "reach": 2433,
+      "impressions": 5787
+     },
+     "Campaña reconocimiento | LR Gasto total 2025": {
+      "reach": 4298,
+      "impressions": 5786
+     }
+    },
+    "sets": {
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento": {
+      "reach": 4298,
+      "impressions": 5786
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños": {
+      "reach": 2433,
+      "impressions": 5787
+     },
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2": {
+      "reach": 1626,
+      "impressions": 2409
+     }
+    },
+    "ads": {
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|Nuevos detalles para ellas": {
+      "reach": 1604,
+      "impressions": 2361
+     },
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|Haz que tu Baby Shower sea aún más especial": {
+      "reach": 20,
+      "impressions": 25
+     },
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|Un recorrido por el lugar donde encontrarás todo para tu bebé - Copia": {
+      "reach": 1586,
+      "impressions": 1798
+     },
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|Haz que tu Baby Shower sea aún más especial - Copia": {
+      "reach": 1159,
+      "impressions": 1469
+     },
+     "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|¿Vives fuera de Lima?": {
+      "reach": 2173,
+      "impressions": 2519
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids Carrusel": {
+      "reach": 595,
+      "impressions": 1542
+     },
+     "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|¡Los nuevos favoritos de los más pequeños están aquí!": {
+      "reach": 18,
+      "impressions": 23
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids Video": {
+      "reach": 294,
+      "impressions": 461
+     },
+     "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|Royal Baby Foto": {
+      "reach": 1928,
+      "impressions": 3784
+     }
+    }
+   },
+   "ads": [
+    [
+     "Nuevos detalles para ellas",
+     "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "Mensajes WhatsApp  2",
+     "Mensajes",
+     "Conversaciones con mensajes iniciadas",
+     16,
+     6,
+     "https://fb.me/1XD1kGupOC5V7PD",
+     37.82,
+     2361,
+     2010,
+     41,
+     3,
+     0,
+     0,
+     0,
+     0.0,
+     16,
+     0,
+     0
+    ],
+    [
+     "Royal Baby Foto",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     1,
+     6,
+     "https://fb.me/2jPv0jKMayPsstn",
+     32.52,
+     3784,
+     2534,
+     51,
+     40,
+     20,
+     0,
+     1,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "TLM Kids Carrusel",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     6,
+     "https://fb.me/1WDcpakuH6n77jd",
+     20.45,
+     1542,
+     897,
+     11,
+     6,
+     3,
+     0,
+     0,
+     0.0,
+     1,
+     0,
+     0
+    ],
+    [
+     "¿Vives fuera de Lima?",
+     "Campaña reconocimiento | LR Gasto total 2025",
+     "Conjunto Reconocimiento",
+     "Reconocimiento",
+     "ThruPlay",
+     1155,
+     4,
+     "https://fb.me/2c9pk0h4mLwA0AG",
+     7.78,
+     2519,
+     2302,
+     22,
+     11,
+     5,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     1155
+    ],
+    [
+     "Haz que tu Baby Shower sea aún más especial - Copia",
+     "Campaña reconocimiento | LR Gasto total 2025",
+     "Conjunto Reconocimiento",
+     "Reconocimiento",
+     "ThruPlay",
+     836,
+     2,
+     "https://fb.me/29LUX4QkzIXK2qN",
+     6.64,
+     1469,
+     1262,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     836
+    ],
+    [
+     "Un recorrido por el lugar donde encontrarás todo para tu bebé - Copia",
+     "Campaña reconocimiento | LR Gasto total 2025",
+     "Conjunto Reconocimiento",
+     "Reconocimiento",
+     "ThruPlay",
+     834,
+     4,
+     "https://fb.me/2kFORsHyYBnkj0x",
+     6.28,
+     1798,
+     1683,
+     4,
+     0,
+     1,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     834
+    ],
+    [
+     "TLM Kids Video",
+     "E-Commerce | LR | Ventas",
+     "Conjunto de ventas - Ropa para niños",
+     "Ventas",
+     "Compras en el sitio web",
+     0,
+     6,
+     "https://fb.me/24wUUuVJ5e3MfGz",
+     4.3,
+     461,
+     352,
+     3,
+     5,
+     1,
+     0,
+     0,
+     0.0,
+     1,
+     0,
+     0
+    ],
+    [
+     "Haz que tu Baby Shower sea aún más especial",
+     "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "Mensajes WhatsApp  2",
+     "Mensajes",
+     "Conversaciones con mensajes iniciadas",
+     0,
+     3,
+     "https://fb.me/2ckfcG0YJ4HGSHL",
+     0.35,
+     25,
+     20,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ],
+    [
+     "¡Los nuevos favoritos de los más pequeños están aquí!",
+     "Mensajes WhatsApp & Tráfico al Perfil | LR",
+     "Mensajes WhatsApp  2",
+     "Mensajes",
+     "Conversaciones con mensajes iniciadas",
+     0,
+     2,
+     "https://fb.me/2ouNpib8JhNBDOA",
+     0.21,
+     23,
+     18,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0.0,
+     0,
+     0,
+     0
+    ]
+   ]
   }
  ]
 }
