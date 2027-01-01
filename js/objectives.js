@@ -1,9 +1,11 @@
 (function () {
   // Datos generados por scripts/build-ads-data.py desde las exportaciones mensuales de Meta Ads en Drive.
-  // En el build llegan incrustados como window.TLM_ADS_DATA.
+  // En el build llegan incrustados como window.TLM_ADS_DATA, dentro de la pagina cifrada.
   const DATA_URL = 'data/tlm-ads-2026.json';
   // Informe por dia (filas por dia, campana y anuncio) del mismo script: da el tramo real del mes anterior.
   const DAILY_URL = 'data/tlm-ads-daily.json';
+  // La pagina publicada no sirve data/: solo este archivo, con la hora del ultimo barrido (scripts/build.js).
+  const VERSION_URL = 'version.json';
   const MONTHS = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
   const SHORT_MONTHS = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
   const GROUP_CLASS = { Ventas: 'sales', Mensajes: 'messages', Reconocimiento: 'branding' };
@@ -1085,7 +1087,7 @@
   // ── Sincronizacion con Drive ───────────────────────────────────────────────
   // El workflow sync-ads-data.yml descarga las hojas de Drive, regenera data/tlm-ads-2026.json y lo
   // publica (tres veces al dia y a pedido). El boton le pide al Web App que lo lance y espera a que el
-  // sello syncedAt del JSON publicado cambie para volver a dibujar el tablero.
+  // sello syncedAt publicado cambie para mostrar los datos nuevos.
   function syncEndpoint() { return SYNC_TRIGGER_RE.test(SYNC_TRIGGER_ENDPOINT) ? SYNC_TRIGGER_ENDPOINT : ''; }
   function syncStamp(data) { return data?.syncedAt || data?.generatedAt || ''; }
   function syncDate(data) {
@@ -1206,13 +1208,15 @@
     if (!response.ok || !result?.ok) throw new Error(result?.error || `HTTP ${response.status}`);
     return result;
   }
+  // Publicada, solo trae el sello del barrido (version.json); en desarrollo, los datos completos.
   async function fetchPublishedData() {
-    const response = await fetch(`${DATA_URL}?cb=${Date.now()}`, { cache: 'no-store' });
+    const response = await fetch(`${window.TLM_ADS_DATA ? VERSION_URL : DATA_URL}?cb=${Date.now()}`, { cache: 'no-store' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
   }
   // El informe por dia es opcional: sin el, el mes en curso se compara contra el mes anterior prorrateado.
   async function fetchDaily() {
+    if (window.TLM_ADS_DAILY) return window.TLM_ADS_DAILY;
     try {
       const response = await fetch(`${DAILY_URL}?cb=${Date.now()}`, { cache: 'no-store' });
       return response.ok ? await response.json() : null;
@@ -1221,6 +1225,13 @@
     }
   }
   async function applyData(data) {
+    // Los datos nuevos vienen en la pagina cifrada: se recarga y la llave de esta sesion la vuelve a abrir.
+    if (window.TLM_ADS_DATA) {
+      const url = new URL(window.location.href);
+      url.searchParams.set('sync', String(Date.now()));
+      window.location.replace(url.toString());
+      return;
+    }
     const raw = await fetchDaily();
     const daily = dailyTotals(raw);
     if (raw) state.dailyRaw = raw;

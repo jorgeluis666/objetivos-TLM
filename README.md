@@ -4,7 +4,7 @@ Dashboard de Agencia Lima Retail para controlar la inversion publicitaria de The
 (Facebook e Instagram). Es una copia adaptada del tablero de Rekluta: la marca solo tiene Meta Ads como
 fuente, facturada en soles.
 
-Version actual: `v1.7.0`.
+Version actual: `v1.14.0`.
 
 ## Versionado
 
@@ -202,14 +202,16 @@ Todo corre en GitHub, sin credenciales de Google. `.github/workflows/sync-ads-da
 1. descarga la carpeta de Drive (`scripts/drive-download.py`): las Hojas de calculo de Google se exportan
    a `.xlsx` y se guarda el ID de cada una (para el boton "Abrir hoja del mes");
 2. regenera `data/tlm-ads-2026.json` (`scripts/build-ads-data.py`);
-3. publica en `main`; GitHub Pages lo sirve en uno o dos minutos.
+3. guarda en `main` y lanza `.github/workflows/deploy-pages.yml`, que publica el tablero cifrado en uno o dos
+   minutos.
 
 Corre de dos formas:
 
 - **Automatica:** 7:00 a. m., 12:00 m. y 5:00 p. m. (hora de Lima). Solo publica si cambiaron los datos.
 - **A pedido:** boton "Actualizar" de la barra superior. Llama al Web App de Apps Script
   `scripts/sync-trigger.gs`, que lanza el workflow con un token guardado en Apps Script (el cliente no
-  entra a GitHub), y el tablero se actualiza solo cuando llega el nuevo JSON (2 a 4 minutos). Como mucho
+  entra a GitHub), y el tablero se recarga solo cuando `version.json` trae la hora del nuevo barrido (2 a 5
+  minutos). Como mucho
   una corrida cada 4 minutos. Mientras `SYNC_TRIGGER_ENDPOINT` (`js/objectives.js`) este vacio, el boton
   solo vuelve a leer los datos publicados.
 
@@ -329,12 +331,13 @@ La fuente publicada es `data/tlm-bitacora-2026.json` (el build la incrusta en `d
 
 | Que | Donde |
 | --- | --- |
-| Contrasena de acceso | `index.html`, al final (`AuthLogin.init`) |
+| Clave de acceso | secret de GitHub `TLM_PAGE_PASSWORD` (nunca en el codigo) |
+| Pantalla de acceso | `deploy/pages-gate.html` |
 | Logo de la barra lateral (carpa) | `assets/logo-tlm.png` |
 | Logo completo | `assets/logo-tlm-completo.jpg` |
 | Favicon | `assets/favicon.png` |
 | Color de marca (verde agua) | `css/dashboard.css`, variables `--brand*` en `:root` |
-| Fondo del login | `login-bg.jpg` en la raiz (el mismo de los demas tableros) |
+| Fondo del login | `assets/login-bg.jpg` (el mismo de los demas tableros) |
 
 La pantalla de acceso usa el azul de LR Suite, como todos los tableros de la agencia.
 
@@ -343,14 +346,22 @@ La pantalla de acceso usa el azul de LR Suite, como todos los tableros de la age
 ```
 npm install
 npm run dev      # live-server en el puerto 3000
-npm run build    # genera dist/index.html con todo embebido
+npm run build    # genera dist/index.html con todo embebido; con TLM_PAGE_PASSWORD sale cifrado
 ```
 
 ## Despliegue
 
-GitHub Pages publica la raiz de la rama `main` del repositorio `jorgeluis666/objetivos-TLM` en
-**https://tlm.limaretail.com/**. Cada push a `main` (incluidos los de la sincronizacion diaria con Drive)
-se publica solo en unos minutos. El archivo `.nojekyll` evita que Pages procese el sitio con Jekyll.
+`.github/workflows/deploy-pages.yml` publica `dist/` en **https://tlm.limaretail.com/** con cada push a `main` y con
+cada barrido de Drive que trae datos nuevos.
+
+- **Clave:** Pages no tiene Basic Auth, asi que `scripts/build.js` cifra el tablero completo, datos incluidos
+  (AES-256-GCM, llave PBKDF2-SHA256 de la clave), dentro de `deploy/pages-gate.html`. Sin el secret
+  `TLM_PAGE_PASSWORD` el workflow no publica.
+- **Cambiar la clave:** actualizar el secret y correr "Publicar en GitHub Pages" a mano. Las sesiones recordadas
+  dejan de servir.
+- **Sin clave solo se lee** la pantalla de acceso, `assets/` y `version.json` (la hora del ultimo barrido). `data/` y el
+  codigo del repositorio no se publican en el dominio.
+- En local, `index.html` abre sin clave.
 
 ### Dominio propio
 
@@ -358,7 +369,8 @@ se publica solo en unos minutos. El archivo `.nojekyll` evita que Pages procese 
   dominio. No borrarlo ni moverlo.
 - DNS en Banahosting (cPanel > Zone Editor > `limaretail.com`): registro **CNAME** `tlm` >
   `jorgeluis666.github.io` (sin ruta: GitHub elige el repo por el archivo `CNAME`).
-- GitHub: Settings > Pages > Source "Deploy from a branch", rama `main`, carpeta `/ (root)`; luego
+- GitHub: Settings > Pages > Source **GitHub Actions** (nunca "Deploy from a branch": publicaria el repositorio
+  entero, con los datos en claro); luego
   *Custom domain* `tlm.limaretail.com` con **Enforce HTTPS** marcado.
 - Todas las rutas del sitio son relativas (`css/...`, `js/...`, `data/...`), asi que funcionan en la raiz
   del dominio sin base path.

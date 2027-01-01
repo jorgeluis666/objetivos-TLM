@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
@@ -7,70 +8,75 @@ const ROOT = path.join(__dirname, '..');
 const DIST_DIR = path.join(ROOT, 'dist');
 const DIST_HTML = path.join(DIST_DIR, 'index.html');
 
+// Datos que viajan dentro del HTML. dist/ no lleva la carpeta data/: lo que se publica va cifrado con la clave.
+const EMBEDDED_DATA = {
+  TLM_ADS_DATA: 'data/tlm-ads-2026.json',
+  TLM_ADS_DAILY: 'data/tlm-ads-daily.json',
+  TLM_REPORT_DATA: 'data/tlm-report-2026.json',
+  TLM_BITACORA: 'data/tlm-bitacora-2026.json',
+  TLM_DRIVE_REPORTS: 'data/tlm-drive-reports.json',
+};
+
 function readFile(relativePath) {
   return fs.readFileSync(path.join(ROOT, relativePath), 'utf8');
 }
 
-// La pantalla de acceso vive fuera del HTML inlineado, asi que dist/ necesita
-// una copia del script y de la imagen de fondo o el build sale sin login.
-function copyLoginAssets() {
-  for (const asset of ['auth-login.js', 'login-bg.jpg']) {
-    const source = path.join(ROOT, asset);
-    if (!fs.existsSync(source)) {
-      console.warn(`[build] falta ${asset}; dist quedara sin ese archivo`);
-      continue;
-    }
-    fs.copyFileSync(source, path.join(DIST_DIR, asset));
-  }
-}
+// GitHub Pages no tiene Basic Auth: con TLM_PAGE_PASSWORD el tablero se cifra (AES-256-GCM, llave
+// PBKDF2-SHA256) dentro de deploy/pages-gate.html, que lo descifra en el navegador con la clave.
+// La salida es compatible con WebCrypto: el tag de GCM va pegado al final del texto cifrado.
+const PBKDF2_ITERATIONS = 600000;
 
-// El logo y el favicon se sirven como archivos: sin esta copia dist/ sale con
-// la marca rota aunque el CSS y el HTML si esten inlineados.
-function copyBrandAssets() {
-  const source = path.join(ROOT, 'assets');
-  if (!fs.existsSync(source)) {
-    console.warn('[build] falta assets/; dist quedara sin logo ni favicon');
-    return;
-  }
-  const target = path.join(DIST_DIR, 'assets');
-  fs.mkdirSync(target, { recursive: true });
-  for (const asset of ['logo-tlm.png', 'favicon.png']) {
-    if (!fs.existsSync(path.join(source, asset))) {
-      console.warn(`[build] falta assets/${asset}; dist quedara sin ese archivo`);
-      continue;
-    }
-    fs.copyFileSync(path.join(source, asset), path.join(target, asset));
-  }
+function encryptPage(html, password) {
+  // Sal fija por marca (no es secreta): la llave que recuerda el navegador sigue sirviendo despues de cada
+  // publicacion y solo deja de servir cuando cambia la clave. El iv si es nuevo en cada build.
+  const salt = crypto.createHash('sha256').update('lr-gate:tlm').digest().subarray(0, 16);
+  const iv = crypto.randomBytes(12);
+  const key = crypto.pbkdf2Sync(password.normalize('NFC'), salt, PBKDF2_ITERATIONS, 32, 'sha256');
+  const cipher = crypto.createCipheriv('aes-256-gcm', key, iv);
+  const data = Buffer.concat([cipher.update(html, 'utf8'), cipher.final(), cipher.getAuthTag()]);
+  const payload = JSON.stringify({
+    iterations: PBKDF2_ITERATIONS,
+    salt: salt.toString('base64'),
+    iv: iv.toString('base64'),
+    data: data.toString('base64'),
+  });
+  const template = readFile('deploy/pages-gate.html');
+  if (template.split('__PAYLOAD__').length !== 2) throw new Error('deploy/pages-gate.html debe contener __PAYLOAD__ exactamente una vez');
+  return template.replace('__PAYLOAD__', () => payload).replace(/\r\n?/g, '\n');
 }
 
 function main() {
   let html = readFile('index.html');
-  const css = readFile('css/dashboard.css').replace(/url\('\.\.\/assets\//g, "url('assets/");
-  const data = readFile('data/tlm-ads-2026.json').replace(/</g, '\\u003c');
-  const bitacoraData = readFile('data/tlm-bitacora-2026.json').replace(/</g, '\\u003c');
-  const reportsData = readFile('data/tlm-drive-reports.json').replace(/</g, '\\u003c');
+  const css = readFile('css/dashboard.css').replaceAll('../assets/', 'assets/');
 
-  // Las funciones de reemplazo evitan que un "$" del codigo se lea como patron de String.replace.
-  html = html.replace(
-    new RegExp('<link rel=\"stylesheet\" href=\"css/dashboard\\.css(?:\\?v=[^\"]+)?\">'),
-    () => `<style>${css}</style>`
-  );
-  // Todos los scripts locales de js/ quedan incrustados (data/tlm-ads-daily.json se sigue leyendo aparte).
-  html = html.replace(/<script src="js\/([\w-]+)\.js(?:\?v=[^"]+)?"><\/script>/g, (_, name) => `<script>${readFile(`js/${name}.js`)}</script>`);
-  html = html.replace(
-    '</head>',
-    () => `<script>window.TLM_ADS_DATA = ${data};window.TLM_BITACORA = ${bitacoraData};window.TLM_DRIVE_REPORTS = ${reportsData};</script></head>`
-  );
-
-  fs.rmSync(DIST_DIR, { recursive: true, force: true });
-  fs.mkdirSync(path.join(DIST_DIR, 'data'), { recursive: true });
-  fs.writeFileSync(DIST_HTML, html, 'utf8');
-  for (const file of ['tlm-ads-2026.json', 'tlm-report-2026.json', 'tlm-ads-daily.json', 'tlm-bitacora-2026.json', 'tlm-drive-reports.json']) {
-    fs.copyFileSync(path.join(ROOT, 'data', file), path.join(DIST_DIR, 'data', file));
+  // Reemplazos con funcion: evitan que un "$" del codigo o de los datos se lea como patron de String.replace.
+  html = html.replace(/<link rel="stylesheet" href="css\/dashboard\.css(?:\?[^"]*)?">/, () => `<style>${css}</style>`);
+  html = html.replace(/<script src="js\/([\w-]+\.js)(?:\?[^"]*)?"><\/script>/g, (_, file) => `<script>${readFile(`js/${file}`)}</script>`);
+  // Un css o js local que no se incruste quedaria roto: dist/ solo lleva lo de abajo.
+  if (/<link rel="stylesheet" href="(?!https:)|<script src="(?!https:)/.test(html)) {
+    throw new Error('index.html carga un css o js local que el build no incrusta');
   }
 
-  copyLoginAssets();
-  copyBrandAssets();
+  // '\\u003c' es el texto < (no el caracter <): un "</script>" en los datos cerraria el <script>.
+  const data = Object.entries(EMBEDDED_DATA)
+    .map(([name, file]) => `window.${name} = ${JSON.stringify(JSON.parse(readFile(file))).replace(/</g, '\\u003c')};`)
+    .join('');
+  html = html.replace('</head>', () => `<script>${data}</script></head>`);
+
+  fs.rmSync(DIST_DIR, { recursive: true, force: true });
+  fs.mkdirSync(DIST_DIR, { recursive: true });
+  const password = process.env.TLM_PAGE_PASSWORD || '';
+  fs.writeFileSync(DIST_HTML, password ? encryptPage(html, password) : html, 'utf8');
+  if (password) console.log('[build] dist/index.html cifrado con TLM_PAGE_PASSWORD');
+  else console.warn('[build] sin TLM_PAGE_PASSWORD: dist/index.html queda sin clave (solo para uso local)');
+
+  // Lo unico legible sin clave: la hora del ultimo barrido, para que el boton "Actualizar" sepa cuando recargar.
+  const { syncedAt = '', generatedAt = '' } = JSON.parse(readFile(EMBEDDED_DATA.TLM_ADS_DATA));
+  fs.writeFileSync(path.join(DIST_DIR, 'version.json'), JSON.stringify({ syncedAt: syncedAt || generatedAt }), 'utf8');
+
+  fs.cpSync(path.join(ROOT, 'assets'), path.join(DIST_DIR, 'assets'), { recursive: true });
+  fs.copyFileSync(path.join(ROOT, 'CNAME'), path.join(DIST_DIR, 'CNAME'));
+  fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), 'User-agent: *\nDisallow: /\n', 'utf8');
 
   console.log(`[build] escrito dist/index.html (${(fs.statSync(DIST_HTML).size / 1024).toFixed(1)} KB)`);
 }
