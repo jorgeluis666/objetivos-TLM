@@ -1,0 +1,60 @@
+name: Publicar en GitHub Pages
+
+# Publica el tablero cifrado en https://tlm.limaretail.com (Settings > Pages > Source "GitHub Actions").
+# Cifra dist/index.html con el secret TLM_PAGE_PASSWORD: sin el, no publica. El barrido de Drive
+# (sync-ads-data.yml) lo lanza cuando trae datos nuevos, porque un push con GITHUB_TOKEN no dispara workflows.
+on:
+  push:
+    branches: [main]
+    # El registro de alertas no cambia el tablero.
+    paths-ignore: ['data/alertas-envios.json', '**.md']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          # Siempre lo ultimo de main, aunque la corrida haya esperado en cola.
+          ref: main
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 20
+
+      - name: Build y cifrado
+        env:
+          TLM_PAGE_PASSWORD: ${{ secrets.TLM_PAGE_PASSWORD }}
+        run: |
+          if [ -z "$TLM_PAGE_PASSWORD" ]; then echo "::error::Falta el secret TLM_PAGE_PASSWORD"; exit 1; fi
+          node scripts/build.js
+
+      - name: Comprobar que no sale nada en claro
+        run: |
+          grep -q 'id="gate-payload"' dist/index.html || { echo "::error::dist/index.html no salio cifrado"; exit 1; }
+          if grep -qE 'TLM_(ADS|REPORT|BITACORA|DRIVE)|script\.google\.com/macros' dist/index.html; then echo "::error::dist/index.html trae datos en claro"; exit 1; fi
+          if [ -e dist/data ]; then echo "::error::dist/ no debe llevar data/"; exit 1; fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

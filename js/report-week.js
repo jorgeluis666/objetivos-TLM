@@ -104,6 +104,7 @@
   // ── Datos ──────────────────────────────────────────────────────────────
   async function load() {
     if (data) return data;
+    if (window.TLM_REPORT_DATA) { data = expand(window.TLM_REPORT_DATA); return data; }
     if (!loading) {
       loading = fetch(`${DATA_URL}?cb=${Date.now()}`, { cache: 'no-store' })
         .then(response => { if (!response.ok) throw new Error(`HTTP ${response.status}`); return response.json(); })
