@@ -2,8 +2,8 @@
  "account": "The Little Market",
  "year": 2026,
  "cutoff": "2026-12-31",
- "generatedAt": "2027-01-01",
- "syncedAt": "2027-01-01T18:57:32Z",
+ "generatedAt": "2027-01-02",
+ "syncedAt": "2027-01-02T03:34:32Z",
  "source": "Exportaciones de Meta Ads (Google Drive)",
  "platform": {
   "key": "meta",
@@ -12293,8 +12293,8 @@
    "lastDay": "2026-12-31",
    "kpis": {
     "spend": 1071.95,
-    "impressions": 120998,
-    "reach": 93715,
+    "impressions": 121007,
+    "reach": 93719,
     "clicks": 1302,
     "landingViews": 585,
     "addToCart": 53,
@@ -12317,8 +12317,8 @@
      "objective": "Ventas",
      "group": "Ventas",
      "spend": 447.66,
-     "impressions": 38580,
-     "reach": 26505,
+     "impressions": 38585,
+     "reach": 26509,
      "clicks": 598,
      "landingViews": 494,
      "addToCart": 42,
@@ -12342,7 +12342,7 @@
        "conversations": 7,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1XVzKszqy3JFrtA"
+       "url": "https://fb.me/2ftgc4pQfvH9Hby"
       },
       {
        "name": "Royal Baby Foto",
@@ -12354,31 +12354,31 @@
        "conversations": 8,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2cMSQ1K2n9ioUtm"
+       "url": "https://fb.me/1Z81sA0TThpNdDO"
       },
       {
        "name": "TLM Kids - Reel nov26",
        "spend": 68.07,
-       "impressions": 6020,
+       "impressions": 6024,
        "clicks": 75,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/29AIKYdZItjR6U1"
+       "url": "https://fb.me/25QrXPo79QOl9rd"
       },
       {
        "name": "NOIA - Carrusel nov26",
        "spend": 63.58,
-       "impressions": 5503,
+       "impressions": 5504,
        "clicks": 62,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2hIlmi90wwimuha"
+       "url": "https://fb.me/31hvdoEl9ms4eRr"
       },
       {
        "name": "TLM Kids Carrusel",
@@ -12390,7 +12390,7 @@
        "conversations": 2,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2a50jaULoPrSwHv"
+       "url": "https://fb.me/1XR9U66hNNkzdBK"
       }
      ]
     },
@@ -12424,7 +12424,7 @@
        "conversations": 68,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2rTvauMxlAA1Owi"
+       "url": "https://fb.me/1YlfPibiAePq9Un"
       },
       {
        "name": "Nuevos detalles para ellas",
@@ -12436,7 +12436,7 @@
        "conversations": 65,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/29Vz056Yhb01Xru"
+       "url": "https://fb.me/2lHiPzq6AkuzPGG"
       },
       {
        "name": "Haz que tu Baby Shower sea aún más especial",
@@ -12448,7 +12448,7 @@
        "conversations": 7,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/27NdTnDUNfKe2Nt"
+       "url": "https://fb.me/28tszKnOialypkD"
       },
       {
        "name": "Calzado de verano - Carrusel nov26",
@@ -12460,7 +12460,7 @@
        "conversations": 4,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/1XZcoHPFVi2Wira"
+       "url": "https://fb.me/2dZfWksNiDnjl0q"
       },
       {
        "name": "TLM Kids - Carrusel nov26 - WhatsApp",
@@ -12472,7 +12472,7 @@
        "conversations": 2,
        "profileVisits": 0,
        "thruplays": 0,
-       "url": "https://fb.me/2ew2fXDrdTLQy0R"
+       "url": "https://fb.me/2cLmfLkhtBP7SsL"
       }
      ]
     },
@@ -12481,7 +12481,7 @@
      "objective": "Reconocimiento",
      "group": "Reconocimiento",
      "spend": 197.57,
-     "impressions": 51546,
+     "impressions": 51550,
      "reach": 42985,
      "clicks": 191,
      "landingViews": 71,
@@ -12499,14 +12499,14 @@
       {
        "name": "Juguetes bebé - Reel nov26",
        "spend": 85.68,
-       "impressions": 21616,
+       "impressions": 21620,
        "clicks": 45,
        "purchases": 0,
        "revenue": 0.0,
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 16066,
-       "url": "https://fb.me/23vJaltPGMjv5wQ"
+       "url": "https://fb.me/2cYreG9so0He0OK"
       },
       {
        "name": "Haz que tu Baby Shower sea aún más especial - Copia",
@@ -12518,7 +12518,7 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 5686,
-       "url": "https://fb.me/2aBHWZLdi8B3AKW"
+       "url": "https://fb.me/23GZZqQjW78eEe3"
       },
       {
        "name": "¿Vives fuera de Lima?",
@@ -12530,7 +12530,7 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 4917,
-       "url": "https://fb.me/24p9PTWcD3IveFR"
+       "url": "https://fb.me/24vbZIInRPC6LLK"
       },
       {
        "name": "Un recorrido por el lugar donde encontrarás todo para tu bebé - Copia",
@@ -12542,7 +12542,7 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 3846,
-       "url": "https://fb.me/242AZkWTzmJpD2c"
+       "url": "https://fb.me/1XHLRbTy1LyBeYr"
       },
       {
        "name": "Beneficios TLM - Reel dic26",
@@ -12554,7 +12554,7 @@
        "conversations": 0,
        "profileVisits": 0,
        "thruplays": 2374,
-       "url": "https://fb.me/1WUqvIU9JxF5gDZ"
+       "url": "https://fb.me/2d6OuvYiWDzmehv"
       }
      ]
     }
@@ -12573,21 +12573,21 @@
      },
      "E-Commerce | LR | Ventas": {
       "reach": 13938,
-      "impressions": 38580
+      "impressions": 38585
      },
      "Campaña reconocimiento | LR Gasto total 2025": {
       "reach": 27196,
-      "impressions": 51546
+      "impressions": 51550
      }
     },
     "sets": {
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento": {
       "reach": 27196,
-      "impressions": 51546
+      "impressions": 51550
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños": {
       "reach": 13938,
-      "impressions": 38580
+      "impressions": 38585
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes Ig - Tienda": {
       "reach": 2093,
@@ -12656,8 +12656,8 @@
       "impressions": 1571
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids - Reel nov26": {
-      "reach": 3455,
-      "impressions": 6020
+      "reach": 3460,
+      "impressions": 6024
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|TLM Kids - Carrusel nov26": {
       "reach": 909,
@@ -12669,11 +12669,11 @@
      },
      "Campaña reconocimiento | LR Gasto total 2025|Conjunto Reconocimiento|Juguetes bebé - Reel nov26": {
       "reach": 14116,
-      "impressions": 21616
+      "impressions": 21620
      },
      "E-Commerce | LR | Ventas|Conjunto de ventas - Ropa para niños|NOIA - Carrusel nov26": {
       "reach": 2921,
-      "impressions": 5503
+      "impressions": 5504
      },
      "Mensajes WhatsApp & Tráfico al Perfil | LR|Mensajes WhatsApp  2|TLM Kids - Carrusel nov26 - WhatsApp": {
       "reach": 269,
@@ -12694,7 +12694,7 @@
      "Compras en el sitio web",
      1,
      29,
-     "https://fb.me/2cMSQ1K2n9ioUtm",
+     "https://fb.me/1Z81sA0TThpNdDO",
      175.27,
      16580,
      11285,
@@ -12716,7 +12716,7 @@
      "Conversaciones con mensajes iniciadas",
      68,
      3,
-     "https://fb.me/2rTvauMxlAA1Owi",
+     "https://fb.me/1YlfPibiAePq9Un",
      169.26,
      12936,
      9552,
@@ -12738,7 +12738,7 @@
      "Conversaciones con mensajes iniciadas",
      65,
      29,
-     "https://fb.me/29Vz056Yhb01Xru",
+     "https://fb.me/2lHiPzq6AkuzPGG",
      157.58,
      11097,
      9217,
@@ -12760,9 +12760,9 @@
      "ThruPlay",
      16066,
      3,
-     "https://fb.me/23vJaltPGMjv5wQ",
+     "https://fb.me/2cYreG9so0He0OK",
      85.68,
-     21616,
+     21620,
      16357,
      45,
      13,
@@ -12782,7 +12782,7 @@
      "Compras en el sitio web",
      4,
      31,
-     "https://fb.me/1XVzKszqy3JFrtA",
+     "https://fb.me/2ftgc4pQfvH9Hby",
      79.66,
      6295,
      4682,
@@ -12804,10 +12804,10 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/29AIKYdZItjR6U1",
+     "https://fb.me/25QrXPo79QOl9rd",
      68.07,
-     6020,
-     4174,
+     6024,
+     4178,
      75,
      65,
      0,
@@ -12826,9 +12826,9 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/2hIlmi90wwimuha",
+     "https://fb.me/31hvdoEl9ms4eRr",
      63.58,
-     5503,
+     5504,
      3579,
      62,
      53,
@@ -12848,7 +12848,7 @@
      "ThruPlay",
      5686,
      23,
-     "https://fb.me/2aBHWZLdi8B3AKW",
+     "https://fb.me/23GZZqQjW78eEe3",
      40.1,
      8327,
      6494,
@@ -12870,7 +12870,7 @@
      "Compras en el sitio web",
      0,
      27,
-     "https://fb.me/2a50jaULoPrSwHv",
+     "https://fb.me/1XR9U66hNNkzdBK",
      39.99,
      2721,
      1747,
@@ -12892,7 +12892,7 @@
      "ThruPlay",
      4917,
      21,
-     "https://fb.me/24p9PTWcD3IveFR",
+     "https://fb.me/24vbZIInRPC6LLK",
      33.01,
      11174,
      10344,
@@ -12914,7 +12914,7 @@
      "Conversaciones con mensajes iniciadas",
      1,
      1,
-     "https://fb.me/1YdwbHuvzKFWl96",
+     "https://fb.me/1YhoyBWQwx0TBFX",
      32.58,
      2113,
      1657,
@@ -12936,7 +12936,7 @@
      "ThruPlay",
      3846,
      23,
-     "https://fb.me/242AZkWTzmJpD2c",
+     "https://fb.me/1XHLRbTy1LyBeYr",
      27.27,
      7347,
      6919,
@@ -12958,7 +12958,7 @@
      "Compras en el sitio web",
      0,
      3,
-     "https://fb.me/2iuwMQwOzfDscdA",
+     "https://fb.me/2dNKDkYOwWejulW",
      21.09,
      1461,
      1038,
@@ -12980,7 +12980,7 @@
      "Conversaciones con mensajes iniciadas",
      6,
      13,
-     "https://fb.me/27NdTnDUNfKe2Nt",
+     "https://fb.me/28tszKnOialypkD",
      19.68,
      953,
      646,
@@ -13002,7 +13002,7 @@
      "Conversaciones con mensajes iniciadas",
      1,
      14,
-     "https://fb.me/1Xv8XYnK0zskXjd",
+     "https://fb.me/1USbZxuQ29PrqwG",
      18.13,
      1074,
      777,
@@ -13024,7 +13024,7 @@
      "Conversaciones con mensajes iniciadas",
      4,
      3,
-     "https://fb.me/1XZcoHPFVi2Wira",
+     "https://fb.me/2dZfWksNiDnjl0q",
      15.04,
      1571,
      1431,
@@ -13046,7 +13046,7 @@
      "ThruPlay",
      2374,
      3,
-     "https://fb.me/1WUqvIU9JxF5gDZ",
+     "https://fb.me/2d6OuvYiWDzmehv",
      11.51,
      3082,
      2871,
@@ -13068,7 +13068,7 @@
      "Conversaciones con mensajes iniciadas",
      0,
      1,
-     "https://fb.me/25k3Oj84kBgulx0",
+     "https://fb.me/24vPlG48xBXu1Fd",
      7.55,
      547,
      434,
@@ -13090,7 +13090,7 @@
      "Conversaciones con mensajes iniciadas",
      2,
      2,
-     "https://fb.me/2ew2fXDrdTLQy0R",
+     "https://fb.me/2cLmfLkhtBP7SsL",
      3.12,
      301,
      267,
@@ -13112,7 +13112,7 @@
      "Conversaciones con mensajes iniciadas",
      1,
      1,
-     "https://fb.me/2sLm0kD7l46Yuik",
+     "https://fb.me/qzwm8vBd6j5v9Su",
      2.27,
      177,
      151,
@@ -13134,7 +13134,7 @@
      "Conversaciones con mensajes iniciadas",
      0,
      3,
-     "https://fb.me/1YkRaiVzUrRkGIT",
+     "https://fb.me/2dbXTHPpiIcXmFC",
      1.51,
      103,
      93,
